@@ -1,0 +1,9 @@
+output_feature,source_feature,transformation,category
+numeric__preg,preg,training median + standard scaling,
+numeric__plas,plas,training median + standard scaling,
+numeric__pres,pres,training median + standard scaling,
+numeric__skin,skin,training median + standard scaling,
+numeric__insu,insu,training median + standard scaling,
+numeric__mass,mass,training median + standard scaling,
+numeric__pedi,pedi,training median + standard scaling,
+numeric__age,age,training median + standard scaling,

@@ -1,0 +1,64 @@
+﻿module,role,source_field,type,unit,description,validation,missing_rule
+diabetes,feature,preg,number,count,Number of prior pregnancies,minimum=0; whole number,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+diabetes,feature,plas,number,mg/dL,Plasma glucose at two hours during oral glucose tolerance test,minimum=0,zero treated as missing; raw retained
+diabetes,feature,pres,number,mmHg,Diastolic blood pressure,minimum=0,zero treated as missing; raw retained
+diabetes,feature,skin,number,mm,Triceps skinfold thickness,minimum=0,zero treated as missing; raw retained
+diabetes,feature,insu,number,µU/mL,Two-hour serum insulin,minimum=0,zero treated as missing; raw retained
+diabetes,feature,mass,number,kg/m²,Body mass index,minimum=0,zero treated as missing; raw retained
+diabetes,feature,pedi,number,unitless,Diabetes pedigree function,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+diabetes,feature,age,number,years,Age in years,minimum=21; whole number,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+diabetes,target,class,category,—,Source target; never an input predictor,"{'tested_negative': 0, 'tested_positive': 1}",missing/unknown label excluded; never impute
+heart_disease,feature,age,number,years,Age,minimum=0; whole number,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,feature,sex,category,—,Source sex code: 0 female; 1 male,"allowed=[0, 1]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,feature,cp,category,—,Chest pain: 1 typical angina; 2 atypical angina; 3 non-anginal; 4 asymptomatic,"allowed=[1, 2, 3, 4]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,feature,trestbps,number,mmHg,Resting blood pressure at hospital admission,minimum=0,zero treated as missing; raw retained
+heart_disease,feature,chol,number,mg/dL,Serum cholesterol,minimum=0,zero treated as missing; raw retained
+heart_disease,feature,fbs,category,—,Fasting glucose >120 mg/dL: 0 false; 1 true,"allowed=[0, 1]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,feature,restecg,category,—,Rest ECG: 0 normal; 1 ST-T abnormality; 2 probable/definite LV hypertrophy,"allowed=[0, 1, 2]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,feature,thalach,number,beats/min,Maximum heart rate achieved,minimum=0,zero treated as missing; raw retained
+heart_disease,feature,exang,category,—,Exercise-induced angina: 0 no; 1 yes,"allowed=[0, 1]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,feature,oldpeak,number,source ST-depression measure,Exercise-related ST depression relative to rest,,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,feature,slope,category,—,Peak exercise ST segment: 1 upsloping; 2 flat; 3 downsloping,"allowed=[1, 2, 3]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,feature,ca,category,—,Number of major vessels colored by fluoroscopy,"allowed=[0, 1, 2, 3]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,feature,thal,category,—,Thallium test: 3 normal; 6 fixed defect; 7 reversible defect,"allowed=[3, 6, 7]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+heart_disease,target,num,category,—,Source target; never an input predictor,"{'0': 0, '1': 1, '2': 1, '3': 1, '4': 1}",missing/unknown label excluded; never impute
+kidney_disease,feature,age,number,years,Age,minimum=0; whole number,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,bp,number,mmHg,Blood pressure,minimum=0,zero treated as missing; raw retained
+kidney_disease,feature,sg,category,—,Urine specific gravity,"allowed=[1.005, 1.01, 1.015, 1.02, 1.025]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,al,category,—,Urine albumin ordinal grade,"allowed=[0, 1, 2, 3, 4, 5]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,su,category,—,Urine sugar ordinal grade,"allowed=[0, 1, 2, 3, 4, 5]",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,rbc,category,—,Red blood cells in urine,"allowed=['normal', 'abnormal']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,pc,category,—,Pus cells,"allowed=['normal', 'abnormal']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,pcc,category,—,Pus cell clumps,"allowed=['present', 'notpresent']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,ba,category,—,Bacteria,"allowed=['present', 'notpresent']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,bgr,number,mg/dL,Random blood glucose,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,bu,number,mg/dL,Blood urea,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,sc,number,mg/dL,Serum creatinine,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,sod,number,mEq/L,Sodium,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,pot,number,mEq/L,Potassium,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,hemo,number,g/dL (conventional; UCI says gms),Hemoglobin,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,pcv,number,% (conventional),Packed cell volume,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,wbcc,number,cells/mm³,White blood cell count (UCI description wc),minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,rbcc,number,million cells/mm³,Red blood cell count (UCI description rc),minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,htn,category,—,Hypertension,"allowed=['yes', 'no']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,dm,category,—,Diabetes mellitus history,"allowed=['yes', 'no']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,cad,category,—,Coronary artery disease history,"allowed=['yes', 'no']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,appet,category,—,Appetite,"allowed=['good', 'poor']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,pe,category,—,Pedal edema,"allowed=['yes', 'no']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,feature,ane,category,—,Anemia,"allowed=['yes', 'no']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+kidney_disease,target,class,category,—,Source target; never an input predictor,"{'notckd': 0, 'ckd': 1}",missing/unknown label excluded; never impute
+liver_disease,feature,Age,number,years,Age; source caps ages over 89 at 90,minimum=0; whole number,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,feature,Gender,category,—,Recorded gender categories,"allowed=['female', 'male']",blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,feature,TB,number,not specified by UCI,Total bilirubin,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,feature,DB,number,not specified by UCI,Direct bilirubin,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,feature,Alkphos,number,not specified by UCI,Alkaline phosphatase,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,feature,Sgpt,number,not specified by UCI,Alanine aminotransferase (ALT),minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,feature,Sgot,number,not specified by UCI,Aspartate aminotransferase (AST),minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,feature,TP,number,not specified by UCI,Total proteins,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,feature,ALB,number,not specified by UCI,Albumin,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,feature,A/G Ratio,number,ratio,Albumin/globulin ratio,minimum=0,blank/?/NaN flagged (records); invalid/corrupt excluded (images)
+liver_disease,target,Selector,category,—,Source target; never an input predictor,"{'1': 1, '2': 0}",missing/unknown label excluded; never impute
+pneumonia,feature,image,image,pixels,"Pediatric frontal grayscale X-ray, 224×224×1; letterbox, divide by 255",Readable canonical source image; retained manifest entry,Corrupt/duplicate/conflict or test-linked development excluded.
+pneumonia,target,parent_directory,category,—,0 NORMAL; 1 PNEUMONIA,Known source directory only,Never impute
+brain_tumor,feature,cjdata.image,image,pixels,"Contrast-enhanced T1 MRI, per-image min–max and letterbox 224×224×1",Finite nonconstant source image; retained manifest entry,Invalid source records fail audit.
+brain_tumor,target,cjdata.label,category,—,1→0 meningioma; 2→1 glioma; 3→2 pituitary tumor,"Allowed source labels 1, 2, 3",Never impute

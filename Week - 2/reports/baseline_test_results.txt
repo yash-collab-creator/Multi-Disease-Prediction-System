@@ -1,0 +1,10 @@
+test_image_manifests (test_prepared_data.PreparedDataTests.test_image_manifests) ... ok
+test_liver_duplicate_removal (test_prepared_data.PreparedDataTests.test_liver_duplicate_removal) ... ok
+test_preprocessors_train_only (test_prepared_data.PreparedDataTests.test_preprocessors_train_only) ... ok
+test_proxy_parsing_and_near_hash (test_prepared_data.PreparedDataTests.test_proxy_parsing_and_near_hash) ... ok
+test_tabular_completeness_and_count (test_prepared_data.PreparedDataTests.test_tabular_completeness_and_count) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.145s
+
+OK

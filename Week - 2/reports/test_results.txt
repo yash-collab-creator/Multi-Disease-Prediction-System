@@ -1,0 +1,13 @@
+test_category_audit_completeness (test_week02.Week02Tests.test_category_audit_completeness) ... ok
+test_fresh_pipeline_factory_unfitted (test_week02.Week02Tests.test_fresh_pipeline_factory_unfitted) ... ok
+test_holdout_canary_transform_does_not_modify_state (test_week02.Week02Tests.test_holdout_canary_transform_does_not_modify_state) ... ok
+test_output_matrix_shapes_names_labels_and_finiteness (test_week02.Week02Tests.test_output_matrix_shapes_names_labels_and_finiteness) ... ok
+test_raw_missing_audit_and_zero_semantics (test_week02.Week02Tests.test_raw_missing_audit_and_zero_semantics) ... ok
+test_source_split_memberships_unchanged (test_week02.Week02Tests.test_source_split_memberships_unchanged) ... ok
+test_train_only_fit_statistics_independent (test_week02.Week02Tests.test_train_only_fit_statistics_independent) ... ok
+test_unit_uncertainty_preserved (test_week02.Week02Tests.test_unit_uncertainty_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.440s
+
+OK

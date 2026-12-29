@@ -1,0 +1,292 @@
+{
+  "generated_at_utc": "2026-12-14T06:30:19.945063+00:00",
+  "purpose": "Week 01 source-file audit; no clinical validation and no model training",
+  "modules": {
+    "brain_tumor": {
+      "status": "AUDITED_RIGHTS_AND_PROVENANCE_HOLD",
+      "archive": "brain.zip",
+      "archive_bytes": 15828590,
+      "archive_sha256": "d50ba9809e414d8a802fa3107e4a4868766840971b5bc755e6b4edc4be9ac6fb",
+      "canonical_root": "brain_tumor_dataset",
+      "archive_member_count": 506,
+      "selected_image_files": 253,
+      "source_expected_count": 253,
+      "decoded_images": 253,
+      "binary_label_counts": {
+        "0": 98,
+        "1": 155
+      },
+      "split_counts": {
+        "unsplit": {
+          "0": 98,
+          "1": 155
+        }
+      },
+      "mirror_files_ignored": 253,
+      "mirror_crc_size_matches": true,
+      "unselected_members": 253,
+      "corrupt_images": [],
+      "byte_duplicate_stats": {
+        "extra_duplicates": 25,
+        "cross_split_groups": 0,
+        "conflicting_label_groups": 0
+      },
+      "decoded_rgb_duplicate_stats": {
+        "extra_duplicates": 25,
+        "cross_split_groups": 0,
+        "conflicting_label_groups": 0
+      },
+      "filename_person_id_overlap_count": 0,
+      "image_modes": {
+        "L": 30,
+        "RGB": 217,
+        "RGBA": 5,
+        "P": 1
+      },
+      "width_range": [
+        150,
+        1920
+      ],
+      "height_range": [
+        168,
+        1427
+      ],
+      "missing_split_class_pairs": [],
+      "notes": [
+        "Source reported count can differ from the actual archive; actual decoded counts are authoritative for this run.",
+        "Canonical folder only; mirror directory and Apple resource forks excluded.",
+        "Exact decoded RGB duplicates are detected; near-duplicates, unknown patient identity and annotation accuracy require further review.",
+        "Filename person-number overlap is a limited proxy, not patient-level validation.",
+        "Images were accessed for audit only; they are not packaged in this delivery."
+      ]
+    },
+    "diabetes": {
+      "status": "AUDITED_REVIEW_REQUIRED",
+      "file": "diabetes.arff",
+      "sha256": "4eddd5b2b64679e8888348e306520a393d6a28e1ddc9643cfb76fc5d912d6d40",
+      "rows": 768,
+      "expected_rows": 768,
+      "features": 8,
+      "raw_target_counts": {
+        "tested_positive": 268,
+        "tested_negative": 500
+      },
+      "binary_label_counts": {
+        "1": 268,
+        "0": 500
+      },
+      "malformed_rows": 0,
+      "missing_targets": 0,
+      "invalid_targets": 0,
+      "structurally_eligible_rows": 768,
+      "complete_case_rows": 392,
+      "missing_by_feature": {},
+      "zero_missing_by_feature": {
+        "insu": 374,
+        "skin": 227,
+        "pres": 35,
+        "mass": 11,
+        "plas": 5
+      },
+      "invalid_by_feature": {},
+      "extra_duplicate_rows_after_normalization": 0,
+      "identical_feature_groups_with_conflicting_labels": 0,
+      "notes": [
+        "Counts are based on preserved source values. No values were imputed or dropped.",
+        "Duplicates may be repeated measurements or distinct patients; audit before deciding.",
+        "Separate all future preprocessing and splits by disease. Missing predictor values are not automatic exclusions; never impute labels."
+      ]
+    },
+    "heart_disease": {
+      "status": "AUDITED_REVIEW_REQUIRED",
+      "file": "processed.cleveland.data",
+      "sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+      "rows": 303,
+      "expected_rows": 303,
+      "features": 13,
+      "raw_target_counts": {
+        "0": 164,
+        "2": 36,
+        "1": 55,
+        "3": 35,
+        "4": 13
+      },
+      "binary_label_counts": {
+        "0": 164,
+        "1": 139
+      },
+      "malformed_rows": 0,
+      "missing_targets": 0,
+      "invalid_targets": 0,
+      "structurally_eligible_rows": 303,
+      "complete_case_rows": 297,
+      "missing_by_feature": {
+        "thal": 2,
+        "ca": 4
+      },
+      "zero_missing_by_feature": {},
+      "invalid_by_feature": {},
+      "extra_duplicate_rows_after_normalization": 0,
+      "identical_feature_groups_with_conflicting_labels": 0,
+      "notes": [
+        "Counts are based on preserved source values. No values were imputed or dropped.",
+        "Duplicates may be repeated measurements or distinct patients; audit before deciding.",
+        "Separate all future preprocessing and splits by disease. Missing predictor values are not automatic exclusions; never impute labels."
+      ]
+    },
+    "kidney_disease": {
+      "status": "AUDITED_REVIEW_REQUIRED",
+      "file": "data.csv",
+      "sha256": "0eeea8d17f5ad8792d854999d6ddf1602ec4e116616f6ccdfdaef0ba8109e694",
+      "rows": 400,
+      "expected_rows": 400,
+      "features": 24,
+      "raw_target_counts": {
+        "ckd": 248,
+        "ckd\t": 2,
+        "notckd": 150
+      },
+      "binary_label_counts": {
+        "1": 250,
+        "0": 150
+      },
+      "malformed_rows": 0,
+      "missing_targets": 0,
+      "invalid_targets": 0,
+      "structurally_eligible_rows": 400,
+      "complete_case_rows": 158,
+      "missing_by_feature": {
+        "rbc": 152,
+        "sod": 87,
+        "pot": 88,
+        "bgr": 44,
+        "rbcc": 131,
+        "pc": 65,
+        "wbcc": 106,
+        "bp": 12,
+        "sg": 47,
+        "al": 46,
+        "su": 49,
+        "pcv": 71,
+        "bu": 19,
+        "sc": 17,
+        "hemo": 52,
+        "age": 9,
+        "htn": 2,
+        "dm": 2,
+        "cad": 2,
+        "pcc": 4,
+        "ba": 4,
+        "appet": 1,
+        "pe": 1,
+        "ane": 1
+      },
+      "zero_missing_by_feature": {},
+      "invalid_by_feature": {},
+      "extra_duplicate_rows_after_normalization": 0,
+      "identical_feature_groups_with_conflicting_labels": 0,
+      "notes": [
+        "Counts are based on preserved source values. No values were imputed or dropped.",
+        "Duplicates may be repeated measurements or distinct patients; audit before deciding.",
+        "Separate all future preprocessing and splits by disease. Missing predictor values are not automatic exclusions; never impute labels."
+      ]
+    },
+    "liver_disease": {
+      "status": "AUDITED_REVIEW_REQUIRED",
+      "file": "Indian Liver Patient Dataset (ILPD).csv",
+      "sha256": "84feac16488de5cf89bd22bd802c77f25841fe93e9ddd32355683e94d46c3425",
+      "rows": 583,
+      "expected_rows": 583,
+      "features": 10,
+      "raw_target_counts": {
+        "1": 416,
+        "2": 167
+      },
+      "binary_label_counts": {
+        "1": 416,
+        "0": 167
+      },
+      "malformed_rows": 0,
+      "missing_targets": 0,
+      "invalid_targets": 0,
+      "structurally_eligible_rows": 583,
+      "complete_case_rows": 579,
+      "missing_by_feature": {
+        "A/G Ratio": 4
+      },
+      "zero_missing_by_feature": {},
+      "invalid_by_feature": {},
+      "extra_duplicate_rows_after_normalization": 13,
+      "identical_feature_groups_with_conflicting_labels": 0,
+      "notes": [
+        "Counts are based on preserved source values. No values were imputed or dropped.",
+        "Duplicates may be repeated measurements or distinct patients; audit before deciding.",
+        "Separate all future preprocessing and splits by disease. Missing predictor values are not automatic exclusions; never impute labels."
+      ]
+    },
+    "pneumonia": {
+      "status": "AUDITED_REVIEW_REQUIRED",
+      "archive": "pneumonia.zip",
+      "archive_bytes": 2463365435,
+      "archive_sha256": "f569fe885b0f921e836f3d6bcc8d7b3442f5e0ca4db4533d06b8cf25d2114ea1",
+      "canonical_root": "chest_xray",
+      "archive_member_count": 17591,
+      "selected_image_files": 5856,
+      "source_expected_count": 5863,
+      "decoded_images": 5856,
+      "binary_label_counts": {
+        "0": 1583,
+        "1": 4273
+      },
+      "split_counts": {
+        "test": {
+          "0": 234,
+          "1": 390
+        },
+        "train": {
+          "0": 1341,
+          "1": 3875
+        },
+        "val": {
+          "0": 8,
+          "1": 8
+        }
+      },
+      "mirror_files_ignored": 5856,
+      "mirror_crc_size_matches": true,
+      "unselected_members": 11735,
+      "corrupt_images": [],
+      "byte_duplicate_stats": {
+        "extra_duplicates": 32,
+        "cross_split_groups": 0,
+        "conflicting_label_groups": 0
+      },
+      "decoded_rgb_duplicate_stats": {
+        "extra_duplicates": 32,
+        "cross_split_groups": 0,
+        "conflicting_label_groups": 0
+      },
+      "filename_person_id_overlap_count": 170,
+      "image_modes": {
+        "L": 5573,
+        "RGB": 283
+      },
+      "width_range": [
+        384,
+        2916
+      ],
+      "height_range": [
+        127,
+        2713
+      ],
+      "missing_split_class_pairs": [],
+      "notes": [
+        "Source reported count can differ from the actual archive; actual decoded counts are authoritative for this run.",
+        "Canonical folder only; mirror directory and Apple resource forks excluded.",
+        "Exact decoded RGB duplicates are detected; near-duplicates, unknown patient identity and annotation accuracy require further review.",
+        "Filename person-number overlap is a limited proxy, not patient-level validation.",
+        "Images were accessed for audit only; they are not packaged in this delivery."
+      ]
+    }
+  }
+}

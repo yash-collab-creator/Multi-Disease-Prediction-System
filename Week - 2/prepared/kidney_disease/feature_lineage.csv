@@ -1,0 +1,49 @@
+output_feature,source_feature,transformation,category
+numeric__age,age,training median + standard scaling,
+numeric__bp,bp,training median + standard scaling,
+numeric__bgr,bgr,training median + standard scaling,
+numeric__bu,bu,training median + standard scaling,
+numeric__sc,sc,training median + standard scaling,
+numeric__sod,sod,training median + standard scaling,
+numeric__pot,pot,training median + standard scaling,
+numeric__hemo,hemo,training median + standard scaling,
+numeric__pcv,pcv,training median + standard scaling,
+numeric__wbcc,wbcc,training median + standard scaling,
+numeric__rbcc,rbcc,training median + standard scaling,
+categorical__sg_1.005,sg,training mode + one-hot,1.005
+categorical__sg_1.01,sg,training mode + one-hot,1.01
+categorical__sg_1.015,sg,training mode + one-hot,1.015
+categorical__sg_1.02,sg,training mode + one-hot,1.02
+categorical__sg_1.025,sg,training mode + one-hot,1.025
+categorical__al_0.0,al,training mode + one-hot,0.0
+categorical__al_1.0,al,training mode + one-hot,1.0
+categorical__al_2.0,al,training mode + one-hot,2.0
+categorical__al_3.0,al,training mode + one-hot,3.0
+categorical__al_4.0,al,training mode + one-hot,4.0
+categorical__al_5.0,al,training mode + one-hot,5.0
+categorical__su_0.0,su,training mode + one-hot,0.0
+categorical__su_1.0,su,training mode + one-hot,1.0
+categorical__su_2.0,su,training mode + one-hot,2.0
+categorical__su_3.0,su,training mode + one-hot,3.0
+categorical__su_4.0,su,training mode + one-hot,4.0
+categorical__su_5.0,su,training mode + one-hot,5.0
+categorical__rbc_abnormal,rbc,training mode + one-hot,abnormal
+categorical__rbc_normal,rbc,training mode + one-hot,normal
+categorical__pc_abnormal,pc,training mode + one-hot,abnormal
+categorical__pc_normal,pc,training mode + one-hot,normal
+categorical__pcc_notpresent,pcc,training mode + one-hot,notpresent
+categorical__pcc_present,pcc,training mode + one-hot,present
+categorical__ba_notpresent,ba,training mode + one-hot,notpresent
+categorical__ba_present,ba,training mode + one-hot,present
+categorical__htn_no,htn,training mode + one-hot,no
+categorical__htn_yes,htn,training mode + one-hot,yes
+categorical__dm_no,dm,training mode + one-hot,no
+categorical__dm_yes,dm,training mode + one-hot,yes
+categorical__cad_no,cad,training mode + one-hot,no
+categorical__cad_yes,cad,training mode + one-hot,yes
+categorical__appet_good,appet,training mode + one-hot,good
+categorical__appet_poor,appet,training mode + one-hot,poor
+categorical__pe_no,pe,training mode + one-hot,no
+categorical__pe_yes,pe,training mode + one-hot,yes
+categorical__ane_no,ane,training mode + one-hot,no
+categorical__ane_yes,ane,training mode + one-hot,yes

@@ -1,0 +1,12 @@
+output_feature,source_feature,transformation,category
+numeric__Age,Age,training median + standard scaling,
+numeric__TB,TB,training median + standard scaling,
+numeric__DB,DB,training median + standard scaling,
+numeric__Alkphos,Alkphos,training median + standard scaling,
+numeric__Sgpt,Sgpt,training median + standard scaling,
+numeric__Sgot,Sgot,training median + standard scaling,
+numeric__TP,TP,training median + standard scaling,
+numeric__ALB,ALB,training median + standard scaling,
+numeric__A/G Ratio,A/G Ratio,training median + standard scaling,
+categorical__Gender_female,Gender,training mode + one-hot,female
+categorical__Gender_male,Gender,training mode + one-hot,male

@@ -1,0 +1,673 @@
+{
+  "brain_tumor": {
+    "module": "brain_tumor",
+    "title": "Brain Tumor Type Classification",
+    "input_type": "medical_images",
+    "source": "https://doi.org/10.6084/m9.figshare.1512427.v8",
+    "source_version": "Jun Cheng, Figshare v8; official .mat archives with PID and cvind.mat",
+    "license": "CC BY 4.0, as recorded in DataCite rights metadata for version 8",
+    "file": "brainTumorDataPublic_*.zip; cvind.mat",
+    "format": "MATLAB v7.3/HDF5 cjdata.image inside ZIP",
+    "features": [
+      {
+        "name": "image",
+        "type": "image",
+        "unit": "pixels",
+        "description": "T1-weighted contrast-enhanced brain MRI slice; MATLAB axes restored; per-image min-max; padded/resized to 224x224x1"
+      }
+    ],
+    "target": {
+      "name": "cjdata.label",
+      "mapping": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+      },
+      "encoded": {
+        "0": "meningioma",
+        "1": "glioma",
+        "2": "pituitary tumor"
+      }
+    },
+    "source_expected_count": 3064,
+    "source_patient_count": 233,
+    "source_splits": [
+      "folds 3–5 train",
+      "fold 2 validation",
+      "fold 1 test"
+    ],
+    "eligibility": "Use readable contrast-enhanced T1 MRI slices from known tumor cases only. Publisher PID used for partitioning only; no PID, mask, border, fold, source member name or label as input feature. Exact duplicate and conflicts screened.",
+    "limitations": "No normal/no-tumor examples; this is a multiclass tumor-type benchmark, not tumor detection or diagnosis."
+  },
+  "diabetes": {
+    "module": "diabetes",
+    "title": "Diabetes",
+    "input_type": "patient_records",
+    "source": "https://www.openml.org/search?id=37&status=active&type=data",
+    "source_version": "OpenML dataset 37 v1; ARFF, NIDDK / Smith et al. (1988)",
+    "license": "OpenML metadata: Public (not a standardized SPDX licence; confirm terms before public redistribution)",
+    "file": "diabetes.arff",
+    "format": "arff",
+    "features": [
+      {
+        "name": "preg",
+        "type": "number",
+        "unit": "count",
+        "description": "Number of prior pregnancies",
+        "minimum": 0,
+        "integer": true
+      },
+      {
+        "name": "plas",
+        "type": "number",
+        "unit": "mg/dL",
+        "description": "Plasma glucose at two hours during oral glucose tolerance test",
+        "minimum": 0,
+        "zero_is_missing": true
+      },
+      {
+        "name": "pres",
+        "type": "number",
+        "unit": "mmHg",
+        "description": "Diastolic blood pressure",
+        "minimum": 0,
+        "zero_is_missing": true
+      },
+      {
+        "name": "skin",
+        "type": "number",
+        "unit": "mm",
+        "description": "Triceps skinfold thickness",
+        "minimum": 0,
+        "zero_is_missing": true
+      },
+      {
+        "name": "insu",
+        "type": "number",
+        "unit": "µU/mL",
+        "description": "Two-hour serum insulin",
+        "minimum": 0,
+        "zero_is_missing": true
+      },
+      {
+        "name": "mass",
+        "type": "number",
+        "unit": "kg/m²",
+        "description": "Body mass index",
+        "minimum": 0,
+        "zero_is_missing": true
+      },
+      {
+        "name": "pedi",
+        "type": "number",
+        "unit": "unitless",
+        "description": "Diabetes pedigree function",
+        "minimum": 0
+      },
+      {
+        "name": "age",
+        "type": "number",
+        "unit": "years",
+        "description": "Age in years",
+        "minimum": 21,
+        "integer": true
+      }
+    ],
+    "target": {
+      "name": "class",
+      "mapping": {
+        "tested_negative": 0,
+        "tested_positive": 1
+      },
+      "encoded": {
+        "0": "dataset negative class",
+        "1": "dataset positive class"
+      }
+    },
+    "source_expected_count": 768,
+    "eligibility": "Use only the source cohort (women of Pima heritage aged at least 21); flag impossible zeros in glucose, pressure, skinfold, insulin and BMI as missing; pregnancy count zero is valid. Exclude unlabeled or malformed records.",
+    "limitations": "Not representative of men, children or the Indian population. Historical cohort; prediction of the recorded diabetes outcome, not a modern diagnostic threshold or calibrated future risk."
+  },
+  "heart_disease": {
+    "module": "heart_disease",
+    "title": "Heart Disease",
+    "input_type": "patient_records",
+    "source": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+    "source_version": "Cleveland processed file only; DOI 10.24432/C52P4X",
+    "license": "CC BY 4.0",
+    "file": "processed.cleveland.data",
+    "format": "headerless_csv",
+    "features": [
+      {
+        "name": "age",
+        "type": "number",
+        "unit": "years",
+        "description": "Age",
+        "minimum": 0,
+        "integer": true
+      },
+      {
+        "name": "sex",
+        "type": "category",
+        "unit": "—",
+        "description": "Source sex code: 0 female; 1 male",
+        "allowed": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "cp",
+        "type": "category",
+        "unit": "—",
+        "description": "Chest pain: 1 typical angina; 2 atypical angina; 3 non-anginal; 4 asymptomatic",
+        "allowed": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "trestbps",
+        "type": "number",
+        "unit": "mmHg",
+        "description": "Resting blood pressure at hospital admission",
+        "minimum": 0,
+        "zero_is_missing": true
+      },
+      {
+        "name": "chol",
+        "type": "number",
+        "unit": "mg/dL",
+        "description": "Serum cholesterol",
+        "minimum": 0,
+        "zero_is_missing": true
+      },
+      {
+        "name": "fbs",
+        "type": "category",
+        "unit": "—",
+        "description": "Fasting glucose >120 mg/dL: 0 false; 1 true",
+        "allowed": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "restecg",
+        "type": "category",
+        "unit": "—",
+        "description": "Rest ECG: 0 normal; 1 ST-T abnormality; 2 probable/definite LV hypertrophy",
+        "allowed": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "thalach",
+        "type": "number",
+        "unit": "beats/min",
+        "description": "Maximum heart rate achieved",
+        "minimum": 0,
+        "zero_is_missing": true
+      },
+      {
+        "name": "exang",
+        "type": "category",
+        "unit": "—",
+        "description": "Exercise-induced angina: 0 no; 1 yes",
+        "allowed": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "oldpeak",
+        "type": "number",
+        "unit": "source ST-depression measure",
+        "description": "Exercise-related ST depression relative to rest"
+      },
+      {
+        "name": "slope",
+        "type": "category",
+        "unit": "—",
+        "description": "Peak exercise ST segment: 1 upsloping; 2 flat; 3 downsloping",
+        "allowed": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "ca",
+        "type": "category",
+        "unit": "—",
+        "description": "Number of major vessels colored by fluoroscopy",
+        "allowed": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "thal",
+        "type": "category",
+        "unit": "—",
+        "description": "Thallium test: 3 normal; 6 fixed defect; 7 reversible defect",
+        "allowed": [
+          3,
+          6,
+          7
+        ]
+      }
+    ],
+    "target": {
+      "name": "num",
+      "mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      },
+      "encoded": {
+        "0": "dataset negative class",
+        "1": "dataset positive class"
+      }
+    },
+    "source_expected_count": 303,
+    "eligibility": "Use the 303-row processed Cleveland subset; preserve original categories; treat ? as missing; exclude absent/invalid targets. Do not pool other hospitals or switch to 0-based recoded versions.",
+    "limitations": "Hospital referral cohort; ca and thal involve advanced tests and may be unavailable at early screening; later evaluate a reduced-feature model."
+  },
+  "kidney_disease": {
+    "module": "kidney_disease",
+    "title": "Chronic Kidney Disease",
+    "input_type": "patient_records",
+    "source": "https://archive.ics.uci.edu/dataset/336/chronic+kidney+disease",
+    "source_version": "UCI data.csv; DOI 10.24432/C5G020",
+    "license": "CC BY 4.0",
+    "file": "data.csv",
+    "format": "header_csv",
+    "features": [
+      {
+        "name": "age",
+        "type": "number",
+        "unit": "years",
+        "description": "Age",
+        "minimum": 0,
+        "integer": true
+      },
+      {
+        "name": "bp",
+        "type": "number",
+        "unit": "mmHg",
+        "description": "Blood pressure",
+        "minimum": 0,
+        "zero_is_missing": true
+      },
+      {
+        "name": "sg",
+        "type": "category",
+        "unit": "—",
+        "description": "Urine specific gravity",
+        "allowed": [
+          1.005,
+          1.01,
+          1.015,
+          1.02,
+          1.025
+        ]
+      },
+      {
+        "name": "al",
+        "type": "category",
+        "unit": "—",
+        "description": "Urine albumin ordinal grade",
+        "allowed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "su",
+        "type": "category",
+        "unit": "—",
+        "description": "Urine sugar ordinal grade",
+        "allowed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "rbc",
+        "type": "category",
+        "unit": "—",
+        "description": "Red blood cells in urine",
+        "allowed": [
+          "normal",
+          "abnormal"
+        ]
+      },
+      {
+        "name": "pc",
+        "type": "category",
+        "unit": "—",
+        "description": "Pus cells",
+        "allowed": [
+          "normal",
+          "abnormal"
+        ]
+      },
+      {
+        "name": "pcc",
+        "type": "category",
+        "unit": "—",
+        "description": "Pus cell clumps",
+        "allowed": [
+          "present",
+          "notpresent"
+        ]
+      },
+      {
+        "name": "ba",
+        "type": "category",
+        "unit": "—",
+        "description": "Bacteria",
+        "allowed": [
+          "present",
+          "notpresent"
+        ]
+      },
+      {
+        "name": "bgr",
+        "type": "number",
+        "unit": "mg/dL",
+        "description": "Random blood glucose",
+        "minimum": 0
+      },
+      {
+        "name": "bu",
+        "type": "number",
+        "unit": "mg/dL",
+        "description": "Blood urea",
+        "minimum": 0
+      },
+      {
+        "name": "sc",
+        "type": "number",
+        "unit": "mg/dL",
+        "description": "Serum creatinine",
+        "minimum": 0
+      },
+      {
+        "name": "sod",
+        "type": "number",
+        "unit": "mEq/L",
+        "description": "Sodium",
+        "minimum": 0
+      },
+      {
+        "name": "pot",
+        "type": "number",
+        "unit": "mEq/L",
+        "description": "Potassium",
+        "minimum": 0
+      },
+      {
+        "name": "hemo",
+        "type": "number",
+        "unit": "g/dL (conventional; UCI says gms)",
+        "description": "Hemoglobin",
+        "minimum": 0
+      },
+      {
+        "name": "pcv",
+        "type": "number",
+        "unit": "% (conventional)",
+        "description": "Packed cell volume",
+        "minimum": 0
+      },
+      {
+        "name": "wbcc",
+        "type": "number",
+        "unit": "cells/mm³",
+        "description": "White blood cell count (UCI description wc)",
+        "minimum": 0
+      },
+      {
+        "name": "rbcc",
+        "type": "number",
+        "unit": "million cells/mm³",
+        "description": "Red blood cell count (UCI description rc)",
+        "minimum": 0
+      },
+      {
+        "name": "htn",
+        "type": "category",
+        "unit": "—",
+        "description": "Hypertension",
+        "allowed": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "dm",
+        "type": "category",
+        "unit": "—",
+        "description": "Diabetes mellitus history",
+        "allowed": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "cad",
+        "type": "category",
+        "unit": "—",
+        "description": "Coronary artery disease history",
+        "allowed": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "appet",
+        "type": "category",
+        "unit": "—",
+        "description": "Appetite",
+        "allowed": [
+          "good",
+          "poor"
+        ]
+      },
+      {
+        "name": "pe",
+        "type": "category",
+        "unit": "—",
+        "description": "Pedal edema",
+        "allowed": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "ane",
+        "type": "category",
+        "unit": "—",
+        "description": "Anemia",
+        "allowed": [
+          "yes",
+          "no"
+        ]
+      }
+    ],
+    "target": {
+      "name": "class",
+      "mapping": {
+        "notckd": 0,
+        "ckd": 1
+      },
+      "encoded": {
+        "0": "dataset negative class",
+        "1": "dataset positive class"
+      }
+    },
+    "source_expected_count": 400,
+    "eligibility": "Use source hospital records only. Normalize literal escaped tabs and whitespace in coded fields; treat ?, empty and NaN as missing; reject unknown labels. Keep 0 as a valid albumin/sugar grade.",
+    "limitations": "Small, single-source hospital sample with substantial missingness; not an independently confirmed diagnosis or CKD staging. comorbidity features do not link to other modules."
+  },
+  "liver_disease": {
+    "module": "liver_disease",
+    "title": "Liver Disease",
+    "input_type": "patient_records",
+    "source": "https://archive.ics.uci.edu/dataset/225/ilpd+indian+liver+patient+dataset",
+    "source_version": "UCI original ILPD file; DOI 10.24432/C5D02C",
+    "license": "CC BY 4.0",
+    "file": "Indian Liver Patient Dataset (ILPD).csv",
+    "format": "headerless_csv",
+    "features": [
+      {
+        "name": "Age",
+        "type": "number",
+        "unit": "years",
+        "description": "Age; source caps ages over 89 at 90",
+        "minimum": 0,
+        "integer": true
+      },
+      {
+        "name": "Gender",
+        "type": "category",
+        "unit": "—",
+        "description": "Recorded gender categories",
+        "allowed": [
+          "female",
+          "male"
+        ]
+      },
+      {
+        "name": "TB",
+        "type": "number",
+        "unit": "not specified by UCI",
+        "description": "Total bilirubin",
+        "minimum": 0
+      },
+      {
+        "name": "DB",
+        "type": "number",
+        "unit": "not specified by UCI",
+        "description": "Direct bilirubin",
+        "minimum": 0
+      },
+      {
+        "name": "Alkphos",
+        "type": "number",
+        "unit": "not specified by UCI",
+        "description": "Alkaline phosphatase",
+        "minimum": 0
+      },
+      {
+        "name": "Sgpt",
+        "type": "number",
+        "unit": "not specified by UCI",
+        "description": "Alanine aminotransferase (ALT)",
+        "minimum": 0
+      },
+      {
+        "name": "Sgot",
+        "type": "number",
+        "unit": "not specified by UCI",
+        "description": "Aspartate aminotransferase (AST)",
+        "minimum": 0
+      },
+      {
+        "name": "TP",
+        "type": "number",
+        "unit": "not specified by UCI",
+        "description": "Total proteins",
+        "minimum": 0
+      },
+      {
+        "name": "ALB",
+        "type": "number",
+        "unit": "not specified by UCI",
+        "description": "Albumin",
+        "minimum": 0
+      },
+      {
+        "name": "A/G Ratio",
+        "type": "number",
+        "unit": "ratio",
+        "description": "Albumin/globulin ratio",
+        "minimum": 0
+      }
+    ],
+    "target": {
+      "name": "Selector",
+      "mapping": {
+        "1": 1,
+        "2": 0
+      },
+      "encoded": {
+        "0": "dataset negative class",
+        "1": "dataset positive class"
+      }
+    },
+    "source_expected_count": 583,
+    "eligibility": "Retain the 10 source fields in their original order; reject unknown target; treat blank values as missing even if the repository summary reports none. Confirm laboratory units from provenance before designing patient input UI.",
+    "limitations": "Regional Indian cohort; gender imbalance; no subtype, stage or future risk label. UCI variable table leaves biochemical units unspecified."
+  },
+  "pneumonia": {
+    "module": "pneumonia",
+    "title": "Pneumonia",
+    "input_type": "medical_images",
+    "source": "https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia",
+    "source_version": "Paul Mooney Kaggle distribution; Kermany et al., Cell (2018), DOI 10.1016/j.cell.2018.02.010",
+    "license": "Original study data described for research; CC BY 4.0 indicated by UCF catalog. Review mirror/original terms before redistribution.",
+    "file": "dataset.zip",
+    "format": "image_zip_or_extracted",
+    "features": [
+      {
+        "name": "image",
+        "type": "image",
+        "unit": "pixels",
+        "description": "One readable source chest X-ray image (.jpg/.jpeg/.png); native resolution; color mode inspected"
+      }
+    ],
+    "target": {
+      "name": "parent_directory",
+      "mapping": {
+        "normal": 0,
+        "pneumonia": 1
+      },
+      "encoded": {
+        "0": "dataset negative class",
+        "1": "dataset positive class"
+      }
+    },
+    "source_expected_count": 5856,
+    "source_splits": [
+      "original test retained after exclusions",
+      "grouped train",
+      "grouped validation"
+    ],
+    "eligibility": "Use canonical decoded pediatric chest X-rays only; preserve the source test holdout, exclude exact duplicates/label conflicts and all development components linked to test through source filename proxies or exact/near pixel hashes. Group remaining train and validation; filenames never model features.",
+    "limitations": "Pediatric single-center cohort. Filename-based groups are not authoritative patient identifiers; true patient-level independence and adult generalization are not established.",
+    "model_input_shape": [
+      224,
+      224,
+      1
+    ]
+  }
+}

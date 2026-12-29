@@ -1,0 +1,282 @@
+{
+  "scope": "Structured clinical records only; four independent source cohorts; no classifier or clinical validation.",
+  "modules": {
+    "diabetes": {
+      "source_rows": 768,
+      "retained_rows": 768,
+      "excluded_rows": 0,
+      "source_file": "datasets\\diabetes\\diabetes.arff",
+      "source_sha256": "4eddd5b2b64679e8888348e306520a393d6a28e1ddc9643cfb76fc5d912d6d40",
+      "raw_input_features": 8,
+      "numeric_input_features": 8,
+      "categorical_input_features": 0,
+      "transformed_features": 8,
+      "splits": {
+        "train": {
+          "rows": 537,
+          "input_features": 8,
+          "output_features": 8,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 447,
+          "class_counts": {
+            "0": 350,
+            "1": 187
+          },
+          "matches_week01_matrix": true
+        },
+        "validation": {
+          "rows": 115,
+          "input_features": 8,
+          "output_features": 8,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 98,
+          "class_counts": {
+            "0": 75,
+            "1": 40
+          },
+          "matches_week01_matrix": true
+        },
+        "test": {
+          "rows": 116,
+          "input_features": 8,
+          "output_features": 8,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 107,
+          "class_counts": {
+            "0": 75,
+            "1": 41
+          },
+          "matches_week01_matrix": true
+        }
+      },
+      "source_missing_cells": 652,
+      "retained_missing_cells": 652,
+      "unit_status_counts": {
+        "documented": 6,
+        "contextual": 1,
+        "derived": 1
+      },
+      "fit_partition": "train only",
+      "training_fit_rows": 537,
+      "training_statistics_independently_verified": true,
+      "heldout_canary_state_unchanged": true,
+      "unknown_encoder_block_all_zero_verified": false,
+      "unknown_encoder_check_applicable": false,
+      "saved_pipeline_roundtrip_verified": true,
+      "week01_split_membership_and_values_preserved": true,
+      "exact_normalized_feature_overlap": 0,
+      "target_and_row_identifier_excluded": true,
+      "clinical_patient_independence_proven": false,
+      "raw_invalid_feature_cells": 0
+    },
+    "heart_disease": {
+      "source_rows": 303,
+      "retained_rows": 303,
+      "excluded_rows": 0,
+      "source_file": "datasets\\heart_disease\\processed.cleveland.data",
+      "source_sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+      "raw_input_features": 13,
+      "numeric_input_features": 5,
+      "categorical_input_features": 8,
+      "transformed_features": 28,
+      "splits": {
+        "train": {
+          "rows": 212,
+          "input_features": 13,
+          "output_features": 28,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 1,
+          "class_counts": {
+            "0": 115,
+            "1": 97
+          },
+          "matches_week01_matrix": true
+        },
+        "validation": {
+          "rows": 45,
+          "input_features": 13,
+          "output_features": 28,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 4,
+          "class_counts": {
+            "0": 24,
+            "1": 21
+          },
+          "matches_week01_matrix": true
+        },
+        "test": {
+          "rows": 46,
+          "input_features": 13,
+          "output_features": 28,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 1,
+          "class_counts": {
+            "0": 25,
+            "1": 21
+          },
+          "matches_week01_matrix": true
+        }
+      },
+      "source_missing_cells": 6,
+      "retained_missing_cells": 6,
+      "unit_status_counts": {
+        "documented": 3,
+        "categorical": 8,
+        "conventional_unconfirmed": 1,
+        "unspecified": 1
+      },
+      "fit_partition": "train only",
+      "training_fit_rows": 212,
+      "training_statistics_independently_verified": true,
+      "heldout_canary_state_unchanged": true,
+      "unknown_encoder_block_all_zero_verified": true,
+      "unknown_encoder_check_applicable": true,
+      "saved_pipeline_roundtrip_verified": true,
+      "week01_split_membership_and_values_preserved": true,
+      "exact_normalized_feature_overlap": 0,
+      "target_and_row_identifier_excluded": true,
+      "clinical_patient_independence_proven": false,
+      "raw_invalid_feature_cells": 0
+    },
+    "kidney_disease": {
+      "source_rows": 400,
+      "retained_rows": 400,
+      "excluded_rows": 0,
+      "source_file": "datasets\\kidney_disease\\data.csv",
+      "source_sha256": "0eeea8d17f5ad8792d854999d6ddf1602ec4e116616f6ccdfdaef0ba8109e694",
+      "raw_input_features": 24,
+      "numeric_input_features": 11,
+      "categorical_input_features": 13,
+      "transformed_features": 48,
+      "splits": {
+        "train": {
+          "rows": 280,
+          "input_features": 24,
+          "output_features": 48,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 735,
+          "class_counts": {
+            "0": 105,
+            "1": 175
+          },
+          "matches_week01_matrix": true
+        },
+        "validation": {
+          "rows": 60,
+          "input_features": 24,
+          "output_features": 48,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 157,
+          "class_counts": {
+            "0": 22,
+            "1": 38
+          },
+          "matches_week01_matrix": true
+        },
+        "test": {
+          "rows": 60,
+          "input_features": 24,
+          "output_features": 48,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 120,
+          "class_counts": {
+            "0": 23,
+            "1": 37
+          },
+          "matches_week01_matrix": true
+        }
+      },
+      "source_missing_cells": 1012,
+      "retained_missing_cells": 1012,
+      "unit_status_counts": {
+        "documented": 9,
+        "categorical": 13,
+        "ambiguous": 1,
+        "unspecified": 1
+      },
+      "fit_partition": "train only",
+      "training_fit_rows": 280,
+      "training_statistics_independently_verified": true,
+      "heldout_canary_state_unchanged": true,
+      "unknown_encoder_block_all_zero_verified": true,
+      "unknown_encoder_check_applicable": true,
+      "saved_pipeline_roundtrip_verified": true,
+      "week01_split_membership_and_values_preserved": true,
+      "exact_normalized_feature_overlap": 0,
+      "target_and_row_identifier_excluded": true,
+      "clinical_patient_independence_proven": false,
+      "raw_invalid_feature_cells": 0
+    },
+    "liver_disease": {
+      "source_rows": 583,
+      "retained_rows": 570,
+      "excluded_rows": 13,
+      "source_file": "datasets\\liver_disease\\Indian Liver Patient Dataset (ILPD).csv",
+      "source_sha256": "84feac16488de5cf89bd22bd802c77f25841fe93e9ddd32355683e94d46c3425",
+      "raw_input_features": 10,
+      "numeric_input_features": 9,
+      "categorical_input_features": 1,
+      "transformed_features": 11,
+      "splits": {
+        "train": {
+          "rows": 399,
+          "input_features": 10,
+          "output_features": 11,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 3,
+          "class_counts": {
+            "0": 115,
+            "1": 284
+          },
+          "matches_week01_matrix": true
+        },
+        "validation": {
+          "rows": 85,
+          "input_features": 10,
+          "output_features": 11,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 0,
+          "class_counts": {
+            "0": 24,
+            "1": 61
+          },
+          "matches_week01_matrix": true
+        },
+        "test": {
+          "rows": 86,
+          "input_features": 10,
+          "output_features": 11,
+          "nonfinite_output_cells": 0,
+          "missing_input_cells": 1,
+          "class_counts": {
+            "0": 25,
+            "1": 61
+          },
+          "matches_week01_matrix": true
+        }
+      },
+      "source_missing_cells": 4,
+      "retained_missing_cells": 4,
+      "unit_status_counts": {
+        "documented": 1,
+        "categorical": 1,
+        "unspecified": 7,
+        "derived": 1
+      },
+      "fit_partition": "train only",
+      "training_fit_rows": 399,
+      "training_statistics_independently_verified": true,
+      "heldout_canary_state_unchanged": true,
+      "unknown_encoder_block_all_zero_verified": true,
+      "unknown_encoder_check_applicable": true,
+      "saved_pipeline_roundtrip_verified": true,
+      "week01_split_membership_and_values_preserved": true,
+      "exact_normalized_feature_overlap": 0,
+      "target_and_row_identifier_excluded": true,
+      "clinical_patient_independence_proven": false,
+      "raw_invalid_feature_cells": 0
+    }
+  },
+  "fields_inspected": 55,
+  "categorical_fields_inspected": 22
+}

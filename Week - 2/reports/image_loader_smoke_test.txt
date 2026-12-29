@@ -1,0 +1,15 @@
+pneumonia train class 0 shape (224, 224, 1) dtype float32 PASS
+pneumonia train class 1 shape (224, 224, 1) dtype float32 PASS
+pneumonia validation class 0 shape (224, 224, 1) dtype float32 PASS
+pneumonia validation class 1 shape (224, 224, 1) dtype float32 PASS
+pneumonia test class 0 shape (224, 224, 1) dtype float32 PASS
+pneumonia test class 1 shape (224, 224, 1) dtype float32 PASS
+brain_tumor train class 0 shape (224, 224, 1) dtype float32 PASS
+brain_tumor train class 2 shape (224, 224, 1) dtype float32 PASS
+brain_tumor train class 1 shape (224, 224, 1) dtype float32 PASS
+brain_tumor validation class 2 shape (224, 224, 1) dtype float32 PASS
+brain_tumor validation class 0 shape (224, 224, 1) dtype float32 PASS
+brain_tumor validation class 1 shape (224, 224, 1) dtype float32 PASS
+brain_tumor test class 2 shape (224, 224, 1) dtype float32 PASS
+brain_tumor test class 0 shape (224, 224, 1) dtype float32 PASS
+brain_tumor test class 1 shape (224, 224, 1) dtype float32 PASS

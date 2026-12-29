@@ -1,0 +1,204 @@
+{
+  "diabetes": {
+    "source_rows": 768,
+    "retained_rows": 768,
+    "excluded_rows": 0,
+    "source_sha256": "4eddd5b2b64679e8888348e306520a393d6a28e1ddc9643cfb76fc5d912d6d40",
+    "missing_values_before_imputation": {
+      "insu": 374,
+      "skin": 227,
+      "pres": 35,
+      "mass": 11,
+      "plas": 5
+    },
+    "exclusion_reasons": {},
+    "features_after_encoding": 8,
+    "splits": {
+      "train": {
+        "rows": 537,
+        "class_counts": {
+          "0": 350,
+          "1": 187
+        },
+        "missing_after_preprocessing": 0
+      },
+      "validation": {
+        "rows": 115,
+        "class_counts": {
+          "0": 75,
+          "1": 40
+        },
+        "missing_after_preprocessing": 0
+      },
+      "test": {
+        "rows": 116,
+        "class_counts": {
+          "0": 75,
+          "1": 41
+        },
+        "missing_after_preprocessing": 0
+      }
+    },
+    "patient_id_available": false,
+    "split_scope": "stratified source records; exact normalized feature duplicates handled; true patient separation cannot be proven",
+    "preprocessor_fit_split": "train only",
+    "seed": 42,
+    "scikit_learn_version": "1.8.0",
+    "exact_feature_overlap_across_splits": 0
+  },
+  "heart_disease": {
+    "source_rows": 303,
+    "retained_rows": 303,
+    "excluded_rows": 0,
+    "source_sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+    "missing_values_before_imputation": {
+      "thal": 2,
+      "ca": 4
+    },
+    "exclusion_reasons": {},
+    "features_after_encoding": 28,
+    "splits": {
+      "train": {
+        "rows": 212,
+        "class_counts": {
+          "0": 115,
+          "1": 97
+        },
+        "missing_after_preprocessing": 0
+      },
+      "validation": {
+        "rows": 45,
+        "class_counts": {
+          "0": 24,
+          "1": 21
+        },
+        "missing_after_preprocessing": 0
+      },
+      "test": {
+        "rows": 46,
+        "class_counts": {
+          "0": 25,
+          "1": 21
+        },
+        "missing_after_preprocessing": 0
+      }
+    },
+    "patient_id_available": false,
+    "split_scope": "stratified source records; exact normalized feature duplicates handled; true patient separation cannot be proven",
+    "preprocessor_fit_split": "train only",
+    "seed": 42,
+    "scikit_learn_version": "1.8.0",
+    "exact_feature_overlap_across_splits": 0
+  },
+  "kidney_disease": {
+    "source_rows": 400,
+    "retained_rows": 400,
+    "excluded_rows": 0,
+    "source_sha256": "0eeea8d17f5ad8792d854999d6ddf1602ec4e116616f6ccdfdaef0ba8109e694",
+    "missing_values_before_imputation": {
+      "rbc": 152,
+      "sod": 87,
+      "pot": 88,
+      "bgr": 44,
+      "rbcc": 131,
+      "pc": 65,
+      "wbcc": 106,
+      "bp": 12,
+      "sg": 47,
+      "al": 46,
+      "su": 49,
+      "pcv": 71,
+      "bu": 19,
+      "sc": 17,
+      "hemo": 52,
+      "age": 9,
+      "htn": 2,
+      "dm": 2,
+      "cad": 2,
+      "pcc": 4,
+      "ba": 4,
+      "appet": 1,
+      "pe": 1,
+      "ane": 1
+    },
+    "exclusion_reasons": {},
+    "features_after_encoding": 48,
+    "splits": {
+      "train": {
+        "rows": 280,
+        "class_counts": {
+          "0": 105,
+          "1": 175
+        },
+        "missing_after_preprocessing": 0
+      },
+      "validation": {
+        "rows": 60,
+        "class_counts": {
+          "0": 22,
+          "1": 38
+        },
+        "missing_after_preprocessing": 0
+      },
+      "test": {
+        "rows": 60,
+        "class_counts": {
+          "0": 23,
+          "1": 37
+        },
+        "missing_after_preprocessing": 0
+      }
+    },
+    "patient_id_available": false,
+    "split_scope": "stratified source records; exact normalized feature duplicates handled; true patient separation cannot be proven",
+    "preprocessor_fit_split": "train only",
+    "seed": 42,
+    "scikit_learn_version": "1.8.0",
+    "exact_feature_overlap_across_splits": 0
+  },
+  "liver_disease": {
+    "source_rows": 583,
+    "retained_rows": 570,
+    "excluded_rows": 13,
+    "source_sha256": "84feac16488de5cf89bd22bd802c77f25841fe93e9ddd32355683e94d46c3425",
+    "missing_values_before_imputation": {
+      "A/G Ratio": 4
+    },
+    "exclusion_reasons": {
+      "same_label_exact_duplicate": 13
+    },
+    "features_after_encoding": 11,
+    "splits": {
+      "train": {
+        "rows": 399,
+        "class_counts": {
+          "0": 115,
+          "1": 284
+        },
+        "missing_after_preprocessing": 0
+      },
+      "validation": {
+        "rows": 85,
+        "class_counts": {
+          "0": 24,
+          "1": 61
+        },
+        "missing_after_preprocessing": 0
+      },
+      "test": {
+        "rows": 86,
+        "class_counts": {
+          "0": 25,
+          "1": 61
+        },
+        "missing_after_preprocessing": 0
+      }
+    },
+    "patient_id_available": false,
+    "split_scope": "stratified source records; exact normalized feature duplicates handled; true patient separation cannot be proven",
+    "preprocessor_fit_split": "train only",
+    "seed": 42,
+    "scikit_learn_version": "1.8.0",
+    "exact_feature_overlap_across_splits": 0
+  }
+}

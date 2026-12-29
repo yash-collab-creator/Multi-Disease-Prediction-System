@@ -1,0 +1,29 @@
+output_feature,source_feature,transformation,category
+numeric__age,age,training median + standard scaling,
+numeric__trestbps,trestbps,training median + standard scaling,
+numeric__chol,chol,training median + standard scaling,
+numeric__thalach,thalach,training median + standard scaling,
+numeric__oldpeak,oldpeak,training median + standard scaling,
+categorical__sex_0.0,sex,training mode + one-hot,0.0
+categorical__sex_1.0,sex,training mode + one-hot,1.0
+categorical__cp_1.0,cp,training mode + one-hot,1.0
+categorical__cp_2.0,cp,training mode + one-hot,2.0
+categorical__cp_3.0,cp,training mode + one-hot,3.0
+categorical__cp_4.0,cp,training mode + one-hot,4.0
+categorical__fbs_0.0,fbs,training mode + one-hot,0.0
+categorical__fbs_1.0,fbs,training mode + one-hot,1.0
+categorical__restecg_0.0,restecg,training mode + one-hot,0.0
+categorical__restecg_1.0,restecg,training mode + one-hot,1.0
+categorical__restecg_2.0,restecg,training mode + one-hot,2.0
+categorical__exang_0.0,exang,training mode + one-hot,0.0
+categorical__exang_1.0,exang,training mode + one-hot,1.0
+categorical__slope_1.0,slope,training mode + one-hot,1.0
+categorical__slope_2.0,slope,training mode + one-hot,2.0
+categorical__slope_3.0,slope,training mode + one-hot,3.0
+categorical__ca_0.0,ca,training mode + one-hot,0.0
+categorical__ca_1.0,ca,training mode + one-hot,1.0
+categorical__ca_2.0,ca,training mode + one-hot,2.0
+categorical__ca_3.0,ca,training mode + one-hot,3.0
+categorical__thal_3.0,thal,training mode + one-hot,3.0
+categorical__thal_6.0,thal,training mode + one-hot,6.0
+categorical__thal_7.0,thal,training mode + one-hot,7.0

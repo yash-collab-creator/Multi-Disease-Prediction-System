@@ -1,0 +1,112 @@
+{
+  "brain_tumor": {
+    "source_images": 3064,
+    "source_patient_ids": 233,
+    "source_patient_cross_fold_groups": 0,
+    "retained_images": 3064,
+    "excluded_images": 0,
+    "exclusion_reasons": {},
+    "source_fold_counts": {
+      "1": 542,
+      "2": 679,
+      "3": 572,
+      "4": 628,
+      "5": 643
+    },
+    "splits": {
+      "train": {
+        "images": 1843,
+        "classes": {
+          "0": 429,
+          "1": 843,
+          "2": 571
+        },
+        "group_count": 142,
+        "source_proxy_count": 142
+      },
+      "validation": {
+        "images": 679,
+        "classes": {
+          "0": 167,
+          "1": 338,
+          "2": 174
+        },
+        "group_count": 46,
+        "source_proxy_count": 46
+      },
+      "test": {
+        "images": 542,
+        "classes": {
+          "0": 112,
+          "1": 245,
+          "2": 185
+        },
+        "group_count": 45,
+        "source_proxy_count": 45
+      }
+    },
+    "overlap_counts": {
+      "group_id": 0,
+      "proxy": 0,
+      "pixel_sha256": 0
+    },
+    "target_mapping": {
+      "0": "meningioma",
+      "1": "glioma",
+      "2": "pituitary tumor"
+    },
+    "source_license": "CC BY 4.0, DataCite DOI 10.6084/m9.figshare.1512427.v8",
+    "partition": "Official folds 3\u20135 train, fold 2 validation, fold 1 test; group by source PID.",
+    "limitation": "Tumor type classification only; no healthy/no tumor class. Historical two-hospital cohort; no clinical evaluation."
+  },
+  "pneumonia": {
+    "source_images": 5856,
+    "retained_images": 5277,
+    "excluded_images": 579,
+    "exclusion_reasons": {
+      "exact_pixel_duplicate": 32,
+      "development_group_overlaps_original_test": 547
+    },
+    "archive_sha256": "f569fe885b0f921e836f3d6bcc8d7b3442f5e0ca4db4533d06b8cf25d2114ea1",
+    "splits": {
+      "train": {
+        "images": 3727,
+        "classes": {
+          "0": 1003,
+          "1": 2724
+        },
+        "group_count": 1909,
+        "source_proxy_count": 1909
+      },
+      "validation": {
+        "images": 932,
+        "classes": {
+          "0": 251,
+          "1": 681
+        },
+        "group_count": 477,
+        "source_proxy_count": 477
+      },
+      "test": {
+        "images": 618,
+        "classes": {
+          "0": 231,
+          "1": 387
+        },
+        "group_count": 403,
+        "source_proxy_count": 403
+      }
+    },
+    "overlap_counts": {
+      "group_id": 0,
+      "proxy": 0,
+      "pixel_sha256": 0
+    },
+    "dhash_candidate_pairs_le_3": 72605,
+    "near_similarity_pairs_after_secondary_check": 34,
+    "near_similarity_rule": "dHash Hamming <=3 AND grayscale 64x64 mean absolute error <=.025 AND centered correlation >=.995",
+    "perceptual_hash_cross_split_pairs": 0,
+    "test_policy": "Keep original test apart from exact duplicated or contradictory images; quarantine development components linked to test; create grouped validation from remaining train+val.",
+    "limitation": "Source filename proxies are conservative and may collide; actual patient independence is not proven. dHash and second-stage intensity similarity are heuristic, not exhaustive near-duplicate detection."
+  }
+}

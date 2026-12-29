@@ -1,0 +1,8 @@
+numeric__preg
+numeric__plas
+numeric__pres
+numeric__skin
+numeric__insu
+numeric__mass
+numeric__pedi
+numeric__age
