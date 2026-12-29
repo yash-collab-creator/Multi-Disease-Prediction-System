@@ -1,0 +1,23 @@
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Medical image archives and extracted images
+*.zip
+datasets/pneumonia/**
+datasets/brain_tumor/**
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

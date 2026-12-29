@@ -1,0 +1,10 @@
+test_image_duplicate_and_corruption (test_verify.TestWeek01.test_image_duplicate_and_corruption) ... ok
+test_literal_tabs (test_verify.TestWeek01.test_literal_tabs) ... ok
+test_missing_image_folder (test_verify.TestWeek01.test_missing_image_folder) ... ok
+test_patient_record_audit (test_verify.TestWeek01.test_patient_record_audit) ... ok
+test_zero_values (test_verify.TestWeek01.test_zero_values) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.106s
+
+OK
